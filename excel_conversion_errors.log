@@ -1,0 +1,18 @@
+[2025-Jul-18 12:47:14 1752842834UTCC] --- New Excel Conversion Request --- 2025-07-18 12:47:14
+[2025-Jul-18 12:47:14 1752842834UTCC] Request method: POST
+[2025-Jul-18 12:47:14 1752842834UTCC] Files received: Array
+(
+    [excel_file] => Array
+        (
+            [name] => export_organic.Competitors.https___editorialge.com_ (1).xlsx
+            [full_path] => export_organic.Competitors.https___editorialge.com_ (1).xlsx
+            [type] => application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+            [tmp_name] => /tmp/phpbpeDoo
+            [error] => 0
+            [size] => 29994
+        )
+
+)
+
+[2025-Jul-18 12:47:16 1752842836UTCC] Generated HTML snippet for PDF:
+<table border="1" cellspacing="0" cellpadding="4" style="width:100%; border-collapse: collapse;"><tr><td style="border:1px solid #ccc;">Domain</td><td style="border:1px solid #ccc;">Competitor Relevance</td><td style="border:1px solid #ccc;">Common Keywords</td><td style="border:1px solid #ccc;">Organic Keywords</td><td style="border:1px solid #ccc;">Organic Traffic</td><td style="border:1px solid #ccc;">Organic Cost</td><td style="border:1px solid #ccc;">Adwords Keywords</td><td style="border:1...

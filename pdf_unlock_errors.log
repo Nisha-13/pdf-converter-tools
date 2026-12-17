@@ -1,0 +1,102 @@
+[18-Jul-2025 10:33:25 UTC] Request method: POST
+[18-Jul-2025 10:33:25 UTC] Files received: Array
+(
+    [pdf] => Array
+        (
+            [name] => protected_Clean and healthy environment.pdf
+            [full_path] => protected_Clean and healthy environment.pdf
+            [type] => application/pdf
+            [tmp_name] => /tmp/phpL33jxi
+            [error] => 0
+            [size] => 72151
+        )
+
+)
+
+[18-Jul-2025 10:33:25 UTC] POST data: Array
+(
+    [password] => 123456
+)
+
+[18-Jul-2025 10:33:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function exec() in /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php:133
+Stack trace:
+#0 /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php(79): isQpdfAvailable()
+#1 {main}
+  thrown in /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php on line 133
+[18-Jul-2025 10:47:20 UTC] Request method: POST
+[18-Jul-2025 10:47:20 UTC] Files received: Array
+(
+    [pdf] => Array
+        (
+            [name] => protected_Clean and healthy environment.pdf
+            [full_path] => protected_Clean and healthy environment.pdf
+            [type] => application/pdf
+            [tmp_name] => /tmp/phpx4WCMm
+            [error] => 0
+            [size] => 72151
+        )
+
+)
+
+[18-Jul-2025 10:47:20 UTC] POST data: Array
+(
+    [password] => 123456
+)
+
+[18-Jul-2025 10:47:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function exec() in /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php:133
+Stack trace:
+#0 /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php(79): isQpdfAvailable()
+#1 {main}
+  thrown in /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php on line 133
+[18-Jul-2025 10:52:46 UTC] --- New Request --- 2025-07-18 10:52:46
+[18-Jul-2025 10:52:46 UTC] Request method: POST
+[18-Jul-2025 10:52:46 UTC] Files received: Array
+(
+    [pdf] => Array
+        (
+            [name] => protected_Clean and healthy environment.pdf
+            [full_path] => protected_Clean and healthy environment.pdf
+            [type] => application/pdf
+            [tmp_name] => /tmp/php2QQ3kE
+            [error] => 0
+            [size] => 72151
+        )
+
+)
+
+[18-Jul-2025 10:52:46 UTC] POST data: Array
+(
+    [password] => 123456
+)
+
+[18-Jul-2025 10:52:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function exec() in /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php:178
+Stack trace:
+#0 /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php(105): isQpdfAvailable()
+#1 {main}
+  thrown in /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php on line 178
+[18-Jul-2025 11:06:20 UTC] --- New Request --- 2025-07-18 11:06:20
+[18-Jul-2025 11:06:20 UTC] Request method: POST
+[18-Jul-2025 11:06:20 UTC] Files received: Array
+(
+    [pdf] => Array
+        (
+            [name] => protected_Clean and healthy environment.pdf
+            [full_path] => protected_Clean and healthy environment.pdf
+            [type] => application/pdf
+            [tmp_name] => /tmp/phpWSncNM
+            [error] => 0
+            [size] => 72151
+        )
+
+)
+
+[18-Jul-2025 11:06:20 UTC] POST data: Array
+(
+    [password] => 123456
+)
+
+[18-Jul-2025 11:06:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function exec() in /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php:178
+Stack trace:
+#0 /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php(105): isQpdfAvailable()
+#1 {main}
+  thrown in /home/u738046303/domains/red-cormorant-553710.hostingersite.com/public_html/handle_remove_password.php on line 178

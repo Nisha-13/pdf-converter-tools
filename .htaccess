@@ -1,0 +1,5 @@
+RewriteEngine On
+RewriteBase /
+
+# Redirect clean blog URLs to blog_details.php
+RewriteRule ^blog/([a-zA-Z0-9_-]+)$ blog_details.php?slug=$1 [L,QSA]
